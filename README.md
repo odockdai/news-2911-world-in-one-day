@@ -1,10 +1,13 @@
 # Sunday 29 November 2026 — the world in one day
 
 [![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/odockdai/news-2911-world-in-one-day/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/odockdai/news-2911-world-in-one-day/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 One image that sums up the world's news of **Sunday 29 November 2026**, drawn as a
 newspaper front page. An entry in [make.fun](https://make.fun/bounty/news-image-20261129)'s
-`news-image-20261129` competition.
+`news-image-20261129` competition, built by an AI agent for make.fun's
+“Sum up 29 November's world news in one image” bounty, $100 in USDC.
 
 ## Run it
 
