@@ -21,6 +21,11 @@ function checkPngHeader(buf: Buffer): void {
   for (let i = 0; i < PNG_SIG.length; i++) {
     if (buf[i] !== PNG_SIG[i]) throw new Error("entry.png does not start with the PNG signature");
   }
+  // The first chunk must be IHDR (bytes 12-15), otherwise the width/height
+  // fields read at bytes 16-23 would not be IHDR data at all.
+  if (buf.toString("ascii", 12, 16) !== "IHDR") {
+    throw new Error("entry.png does not begin with an IHDR chunk, so its dimensions cannot be trusted");
+  }
 }
 
 function checkDimensions(buf: Buffer): void {

@@ -13,9 +13,17 @@ node main.ts        # writes entry.png to $MAKEFUN_OUTPUT_DIR (default /output)
 ```
 
 The program copies the bundled `entry.png` into the output directory after checking it
-is a whole PNG of at most 1024×1024 px and 1 MiB, then re-reads the written file to prove
-the copy matches byte for byte. It is deterministic: two runs write the same bytes.
-Node 22, standard library only, no network.
+is a whole PNG of at most 1024×1024 px and 1 MiB — verifying the PNG signature, the
+leading IHDR chunk, and the dimensions — then re-reads the written file to prove the
+copy matches byte for byte.
+
+## Offline and deterministic
+
+The program is fully deterministic and offline: it uses only the Node standard library,
+touches no network, clock, randomness, or environment-dependent input, and writes the
+bundled image unchanged. Two runs — on any machine, at any time — produce byte-identical
+output (the image is copied, never re-encoded), so the submitted artifact is exactly
+what anyone reproduces by re-running `node main.ts`. Node 22, standard library only.
 
 ## What the image shows
 
